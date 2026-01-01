@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"fam-intercom","appId":"1:842227340642:android:68e6b62cf65a90f2ea483b","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"fam-intercom","configurations":{"android":"1:842227340642:android:68e6b62cf65a90f2ea483b","web":"1:842227340642:web:2d304b29e74523ddea483b"}}}}}}
